@@ -1,0 +1,7 @@
+*.tmp
+*.pbi_tmp
+.pbi/
+.DS_Store
+Thumbs.db
+.env
+*.token
